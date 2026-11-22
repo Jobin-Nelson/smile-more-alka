@@ -4,15 +4,21 @@ import QnYearList from "./components/QnList";
 import QnTest from "./components/QnTest";
 
 export default function App() {
-  const [qnYearIdx, setQnYearIdx] = useState<number>(0);
-  const [qnIdx, setQnIdx] = useState<number>(0);
+  const [selectedQnYear, setSelectedQnYear] = useState<number>(2022);
+  const [qnNum, setQnNum] = useState<number>(1);
 
-  function selectYear(idx: number) {
-    setQnYearIdx((_: number) => idx);
-    setQnIdx((_: number) => 0);
+  function selectYear(year: number) {
+    setSelectedQnYear((_: number) => year);
+    selectQn(1);
   }
-  function selectQn(idx: number) {
-    setQnIdx((_: number) => idx);
+  function selectQn(num: number) {
+    setQnNum((_: number) => num);
+  }
+  function onPrev() {
+    setQnNum((n: number) => n - 1);
+  }
+  function onNext() {
+    setQnNum((n: number) => n + 1);
   }
 
   const qns = [
@@ -20,12 +26,14 @@ export default function App() {
       year: 2023,
       questions: [
         {
-          question: "What is your name?",
+          num: 1,
+          question: "What is your name? (2023)",
           choices: ["John", "Micheal", "Jane", "Bob"],
           answer: 2,
         },
         {
-          question: "What is your pet name?",
+          num: 2,
+          question: "What is your pet name? (2023)",
           choices: ["Rocky", "Shadow", "Simba", "puss"],
           answer: 3,
         },
@@ -35,12 +43,14 @@ export default function App() {
       year: 2022,
       questions: [
         {
-          question: "What is your name?",
+          num: 1,
+          question: "What is your name? (2022)",
           choices: ["John", "Micheal", "Jane", "Bob"],
           answer: 2,
         },
         {
-          question: "What is your pet name?",
+          num: 2,
+          question: "What is your pet name? (2022)",
           choices: ["Rocky", "Shadow", "Simba", "puss"],
           answer: 3,
         },
@@ -50,12 +60,14 @@ export default function App() {
       year: 2021,
       questions: [
         {
-          question: "What is your name?",
+          num: 1,
+          question: "What is your name? (2021)",
           choices: ["John", "Micheal", "Jane", "Bob"],
           answer: 2,
         },
         {
-          question: "What is your pet name?",
+          num: 2,
+          question: "What is your pet name? (2021)",
           choices: ["Rocky", "Shadow", "Simba", "puss"],
           answer: 3,
         },
@@ -63,21 +75,28 @@ export default function App() {
     },
   ];
 
+  const curQns = qns.find((q) => q.year == selectedQnYear);
+  const curQn = curQns.questions.find((q) => q.num == qnNum);
+  const maxNum = curQns.questions.reduce((max, q) =>
+    max.num > q.num ? max : q,
+  ).num;
+
   return (
     <div className="max-w-3xl mx-auto flex flex-col p-4 gap-3">
       <Header />
       <div className="flex">
         <div className="w-30">
-          <QnYearList qnYearList={qns} />
+          <QnYearList
+            qnYearList={qns}
+            selectedQnYear={selectedQnYear}
+            selectYear={selectYear}
+          />
         </div>
 
         <div className="m-4"></div>
 
         <div className="flex-auto">
-          <QnTest
-            qnNum={qnIdx + 1}
-            qn={qns.at(qnYearIdx).questions.at(qnIdx)}
-          />
+          <QnTest qn={curQn} onNext={onNext} onPrev={onPrev} maxNum={maxNum} />
         </div>
       </div>
     </div>

@@ -8,24 +8,40 @@ type QnYear = {
 
 type QnYearItemProps = {
   qnYear: QnYear;
+  selectedQnYear: number;
+  selectYear: (num: number) => void;
 };
 
 type QnYearListProps = {
   qnYearList: QnYear[];
+  selectedQnYear: number;
+  selectYear: (num: number) => void;
 };
-export default function QnYearList({ qnYearList }: QnYearListProps) {
+export default function QnYearList({
+  qnYearList,
+  selectedQnYear,
+  selectYear,
+}: QnYearListProps) {
   return (
     <div className="flex flex-col gap-4">
       {qnYearList.map((q) => (
-        <QnYearItem qnYear={q} />
+        <QnYearItem
+          key={q.year}
+          qnYear={q}
+          selectedQnYear={selectedQnYear}
+          selectYear={selectYear}
+        />
       ))}
     </div>
   );
 }
 
-function QnYearItem({ qnYear }: QnYearItemProps) {
+function QnYearItem({ qnYear, selectedQnYear, selectYear }: QnYearItemProps) {
   return (
-    <Button variant="secondary">
+    <Button
+      variant={selectedQnYear == qnYear.year ? "primary" : "secondary"}
+      onClick={() => selectYear(qnYear.year)}
+    >
       {qnYear.year} - #{qnYear.questions.length}
     </Button>
   );

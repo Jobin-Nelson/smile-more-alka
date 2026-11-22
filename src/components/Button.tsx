@@ -14,10 +14,11 @@ export default function Button({
   return (
     <button
       className={twMerge(
-        "rounded-2xl p-4 bg-cyan-500",
+        "transition-colors rounded px-2 py-1 disabled:opacity-30 disabled:cursor-not-allowed",
         getVariant(variant),
         className,
       )}
+      {...props}
     >
       {props.children}
     </button>
