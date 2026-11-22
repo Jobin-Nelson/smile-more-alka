@@ -64,12 +64,15 @@ export default function App() {
   ];
 
   return (
-    <div className="max-w-3xl mx-auto flex flex-col p-4 gap-4">
+    <div className="max-w-3xl mx-auto flex flex-col p-4 gap-3">
       <Header />
       <div className="flex">
-        <div className="flex-1/8">
+        <div className="w-30">
           <QnYearList qnYearList={qns} />
         </div>
+
+        <div className="m-4"></div>
+
         <div className="flex-auto">
           <QnTest
             qnNum={qnIdx + 1}
