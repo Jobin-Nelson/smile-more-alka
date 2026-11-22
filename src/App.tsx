@@ -82,10 +82,15 @@ export default function App() {
   ];
 
   const curQns = qns.find((q) => q.year == selectedQnYear);
-  const curQn = curQns.questions.find((q) => q.num == qnNum);
-  const maxNum = curQns.questions.reduce((max, q) =>
+  const curQn = curQns?.questions.find((q) => q.num == qnNum);
+  const maxNum = curQns?.questions.reduce((max, q) =>
     max.num > q.num ? max : q,
-  ).num;
+  ).num ?? 1;
+
+  // Fallback if question not found (shouldn't happen with valid data)
+  if (!curQn) {
+    return <div className="max-w-3xl mx-auto flex flex-col p-4 gap-3"><Header /><div>Question not found</div></div>;
+  }
 
   return (
     <div className="max-w-3xl mx-auto flex flex-col p-4 gap-3">

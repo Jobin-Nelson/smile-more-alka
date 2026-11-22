@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Button from "./Button";
 
 export type Question = {
@@ -24,6 +24,12 @@ type IsCorrect = (typeof IsCorrect)[keyof typeof IsCorrect];
 
 export default function QnTest({ qn, onPrev, onNext, maxNum }: QnTestProps) {
   const [isCorrect, setIsCorrect] = useState<IsCorrect>(IsCorrect.UnAnswered);
+
+  // Reset answer state when question changes (new question object reference)
+  useEffect(() => {
+    setIsCorrect(IsCorrect.UnAnswered);
+  }, [qn]);
+
   console.log(isCorrect);
   return (
     <div className="m-auto p-4 border-2 rounded-2xl flex flex-col gap-1">
