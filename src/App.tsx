@@ -71,6 +71,12 @@ export default function App() {
           choices: ["Rocky", "Shadow", "Simba", "puss"],
           answer: 3,
         },
+        {
+          num: 3,
+          question: "What is your pet name? (2021)",
+          choices: ["Rocky", "Shadow", "Simba", "puss"],
+          answer: 3,
+        },
       ],
     },
   ];
