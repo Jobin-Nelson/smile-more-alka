@@ -26,7 +26,10 @@ export default function QnYearList({
   dueCounts,
 }: QnYearListProps) {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-2 animate-fade-in">
+      <div className="px-2 py-1 text-xs font-semibold text-zinc-500 uppercase tracking-wider">
+        Years
+      </div>
       {qnYearList.map((q) => (
         <QnYearItem
           key={q.year}
@@ -46,17 +49,20 @@ function QnYearItem({
   selectYear,
   dueCount,
 }: QnYearItemProps) {
+  const isSelected = selectedQnYear == qnYear.year;
+
   return (
     <Button
-      variant={selectedQnYear == qnYear.year ? "primary" : "secondary"}
+      variant={isSelected ? "primary" : "secondary"}
       onClick={() => selectYear(qnYear.year)}
-      className="justify-between"
+      className="justify-between gap-2 w-full animate-slide-in"
     >
-      <span>
-        {qnYear.year} - #{qnYear.questions.length}
+      <span className="truncate font-medium text-sm">{qnYear.year}</span>
+      <span className="text-xs text-zinc-500 flex-shrink-0">
+        #{qnYear.questions.length}
       </span>
       {dueCount > 0 && (
-        <span className="bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">
+        <span className="bg-red-500/20 text-red-300 border border-red-500/30 text-xs px-2 py-0.5 rounded-full flex-shrink-0 font-medium animate-pulse">
           {dueCount} due
         </span>
       )}

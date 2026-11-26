@@ -59,21 +59,19 @@ export default function App() {
   }
 
   return (
-    <div className="max-w-3xl mx-auto flex flex-col p-4 gap-3">
+    <div className="min-h-screen bg-zinc-950 flex flex-col">
       <Header />
-      <div className="flex">
-        <div className="w-30">
+      <main className="flex-1 flex w-full max-w-7xl mx-auto px-4 py-4 gap-6">
+        <aside className="w-32 sm:w-40 flex-shrink-0">
           <QnYearList
             qnYearList={questionsData}
             selectedQnYear={selectedQnYear}
             selectYear={selectYear}
             dueCounts={yearDueCounts}
           />
-        </div>
+        </aside>
 
-        <div className="m-4"></div>
-
-        <div className="flex-auto">
+        <div className="flex-1 min-w-0">
           <QnTest
             key={curQuestionId}
             qn={curQn}
@@ -86,7 +84,7 @@ export default function App() {
             onRecordAttempt={recordAttempt}
           />
         </div>
-      </div>
+      </main>
     </div>
   );
 }
