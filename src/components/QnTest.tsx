@@ -18,6 +18,11 @@ export type Question = {
   choices: string[];
 };
 
+type SrQueueInfo = {
+  currentIndex: number;
+  total: number;
+};
+
 type QnTestProps = {
   qn: Question;
   onPrev: () => void;
@@ -31,6 +36,9 @@ type QnTestProps = {
     quality: QualityRatingType,
     responseTimeMs?: number,
   ) => void;
+  studyMode?: "manual" | "sr";
+  srQueueInfo?: SrQueueInfo;
+  onSrNext?: () => void;
 };
 
 const AnswerState = {
@@ -48,12 +56,17 @@ export default function QnTest({
   srState,
   isDue,
   onRecordAttempt,
+  studyMode = "manual",
+  srQueueInfo,
+  onSrNext,
 }: QnTestProps) {
   const [answerState, setAnswerState] = useState<AnswerState>(
     AnswerState.UnAnswered,
   );
   const [selectedChoice, setSelectedChoice] = useState<number | null>(null);
   const [showQualityRating, setShowQualityRating] = useState(false);
+  const [showConfirmation, setShowConfirmation] = useState(false);
+  const [confirmationMessage, setConfirmationMessage] = useState("");
   const [answerStartTime] = useState<number>(() => Date.now());
 
   const handleChoiceClick = (choiceIndex: number) => {
@@ -68,15 +81,57 @@ export default function QnTest({
 
     const responseTimeMs = Date.now() - answerStartTime;
     onRecordAttempt(questionId, quality, responseTimeMs);
-    setShowQualityRating(false);
-    // Note: We don't auto-advance; user clicks Next to continue
+    // Set to TRUE to hide the QualityRating component (it shows when false)
+    setShowQualityRating(true);
+
+    // In SR mode, show confirmation and auto-advance after a delay
+    if (studyMode === "sr" && srState) {
+      setConfirmationMessage(`✓ Rated! Next review: ${formatNextReview(srState.nextReviewDate)}`);
+      setShowConfirmation(true);
+      // Auto-advance after 1.5 seconds
+      setTimeout(() => {
+        if (onSrNext) {
+          onSrNext();
+        }
+      }, 1500);
+    }
+  };
+
+  // Handle completion of SR session
+  const handleSrComplete = () => {
+    setConfirmationMessage("🎉 SR Session Complete! All due questions reviewed.");
+    setShowConfirmation(true);
+    // Reset after 3 seconds
+    setTimeout(() => {
+      setShowConfirmation(false);
+    }, 3000);
   };
 
   const isAnswered = answerState === AnswerState.Answered;
   const correctAnswer = qn.choices[qn.answer - 1];
+  const isSrMode = studyMode === "sr";
+  const isLastSrQuestion = isSrMode && srQueueInfo && srQueueInfo.currentIndex >= srQueueInfo.total - 1;
 
   return (
     <div className="m-auto w-full max-w-3xl p-5 border border-zinc-700 rounded-2xl bg-zinc-900/50 backdrop-blur-sm flex flex-col gap-4 shadow-xl shadow-black/20">
+      {/* SR Mode Progress Bar */}
+      {isSrMode && srQueueInfo && (
+        <div className="w-full mb-2">
+          <div className="flex justify-between text-xs text-zinc-400 mb-1">
+            <span>Question {srQueueInfo.currentIndex + 1} of {srQueueInfo.total}</span>
+            <span>{Math.round(((srQueueInfo.currentIndex + 1) / srQueueInfo.total) * 100)}%</span>
+          </div>
+          <div className="h-2 bg-zinc-800 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-gradient-to-r from-violet-500 to-purple-500 transition-all duration-300"
+              style={{
+                width: `${((srQueueInfo.currentIndex + 1) / srQueueInfo.total) * 100}%`,
+              }}
+            />
+          </div>
+        </div>
+      )}
+
       {/* Header with navigation and answer reveal */}
       <div className="flex justify-between items-center gap-4 flex-wrap">
         <Button
@@ -116,6 +171,13 @@ export default function QnTest({
             </span>
           )}
 
+          {/* SR Mode indicator */}
+          {isSrMode && (
+            <span className="text-xs px-2.5 py-1 rounded-lg bg-violet-600/20 border border-violet-500/30 text-violet-300 whitespace-nowrap">
+              SR Mode
+            </span>
+          )}
+
           {isAnswered && (
             <div className="text-sm font-medium text-green-300 px-2.5 py-1 rounded-lg bg-green-900/20 border border-green-600/30">
               ✓ Answer: {correctAnswer}
@@ -124,11 +186,11 @@ export default function QnTest({
         </div>
 
         <Button
-          onClick={onNext}
-          disabled={qn.num === maxNum}
+          onClick={isLastSrQuestion ? handleSrComplete : (onSrNext || onNext)}
+          disabled={isLastSrQuestion ? false : isSrMode ? false : qn.num === maxNum}
           className="min-w-[80px]"
         >
-          Next →
+          {isLastSrQuestion ? "Complete Session" : "Next →"}
         </Button>
       </div>
 
@@ -161,10 +223,21 @@ export default function QnTest({
         }}
       />
 
-      {/* Show confirmation after quality rating */}
-      {showQualityRating && questionId && srState && (
+      {/* Show confirmation after quality rating (manual mode) or SR auto-advance */}
+      {showConfirmation && (
         <div className="mt-2 p-3 bg-green-900/30 border border-green-600/40 rounded-lg text-green-300 text-sm text-center animate-pulse">
-          ✓ Rated! Next review: {formatNextReview(srState.nextReviewDate)}
+          {confirmationMessage}
+        </div>
+      )}
+
+      {/* SR Session Complete */}
+      {isLastSrQuestion && showConfirmation && (
+        <div className="mt-4 p-4 bg-violet-900/30 border border-violet-500/40 rounded-lg text-violet-300 text-center">
+          <div className="text-xl mb-2">🎉</div>
+          <div className="font-medium">SR Session Complete!</div>
+          <div className="text-sm text-zinc-400 mt-1">
+            All {srQueueInfo?.total} due questions reviewed.
+          </div>
         </div>
       )}
     </div>
