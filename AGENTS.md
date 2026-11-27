@@ -145,6 +145,10 @@ interface AttemptRecord {
 - Main branch: `main`
 - Recent commits: spaced repetition implementation (SM-2 algorithm, localStorage persistence, quality rating UI, due count badges)
 
+## Tools available
+
+- Playwright cli is available globally and chromium is already installed
+
 ## Testing
 
 No test framework configured yet. Consider adding Vitest + React Testing Library when tests are needed.

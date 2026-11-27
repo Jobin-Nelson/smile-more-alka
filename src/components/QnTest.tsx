@@ -145,7 +145,7 @@ export default function QnTest({
             key={i}
             choice={choice}
             isSelected={selectedChoice === i}
-            isCorrect={isAnswered ? i === qn.answer : null}
+            isCorrect={isAnswered ? i === qn.answer - 1 : null}
             onClick={() => handleChoiceClick(i)}
             disabled={isAnswered}
           />
