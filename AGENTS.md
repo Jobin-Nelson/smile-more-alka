@@ -133,19 +133,11 @@ interface AttemptRecord {
 ## Important Notes
 
 - **Always use `pnpm`** instead of `npm` for package management
+- App is always running on port 5173 no need to launch it again
 - TypeScript config uses project references (`tsconfig.app.json` for app, `tsconfig.node.json` for Vite config)
 - ESLint configured with flat config (`eslint.config.js`)
 - Questions now loaded from `src/data/questions.json` (imported in App.tsx)
 - Spaced repetition state persists across sessions via localStorage
-
-## Tools Available
-
-- Playwright cli
-
-### Conventions
-
-- Save screenshots to `./screenshots/` with descriptive names
-- Return structured JSON where possible using page.evaluate()
 
 ## Git Workflow
 
