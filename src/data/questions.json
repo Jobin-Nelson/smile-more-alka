@@ -1,58 +1,2646 @@
 [
   {
-    "year": 2023,
+    "year": 2025,
     "questions": [
       {
         "num": 1,
-        "question": "What is your name? (2023)",
-        "choices": ["John", "Micheal", "Jane", "Bob"],
+        "question": "Cusp capping is considered when the extension of the cavity preparation reaches which of the following?",
+        "choices": [
+          "More than half of the primary groove to the central groove",
+          "More than two-thirds or half of the primary groove to the central groove",
+          "More than half of the secondary groove to the central groove",
+          "Extension is limited to the marginal ridge only"
+        ],
         "answer": 2
       },
       {
         "num": 2,
-        "question": "What is your pet name? (2023)",
-        "choices": ["Rocky", "Shadow", "Simba", "puss"],
-        "answer": 3
-      }
-    ]
-  },
-  {
-    "year": 2022,
-    "questions": [
-      {
-        "num": 1,
-        "question": "What is your name? (2022)",
-        "choices": ["John", "Micheal", "Jane", "Bob"],
-        "answer": 2
-      },
-      {
-        "num": 2,
-        "question": "What is your pet name? (2022)",
-        "choices": ["Rocky", "Shadow", "Simba", "puss"],
-        "answer": 3
-      }
-    ]
-  },
-  {
-    "year": 2021,
-    "questions": [
-      {
-        "num": 1,
-        "question": "What is your name? (2021)",
-        "choices": ["John", "Micheal", "Jane", "Bob"],
-        "answer": 2
-      },
-      {
-        "num": 2,
-        "question": "What is your pet name? (2021)",
-        "choices": ["Rocky", "Shadow", "Simba", "puss"],
-        "answer": 3
+        "question": "A Class II MO restoration placed on a maxillary first premolar presents with a cervical overhang. What is the most likely anatomical reason for this?",
+        "choices": [
+          "Mesial marginal developmental groove",
+          "Canine eminence/fossa",
+          "Stippling",
+          "Mesial concavity"
+        ],
+        "answer": 1
       },
       {
         "num": 3,
-        "question": "What is your pet name? (2021)",
-        "choices": ["Rocky", "Shadow", "Simba", "puss"],
+        "question": "Why is the marginal ridge or groove rounded during premolar restoration in partial denture cases?",
+        "choices": [
+          "To act as a rest seat",
+          "To prevent food impaction",
+          "To aid in distribution of occlusal forces",
+          "To enhance retention of the rest seat"
+        ],
         "answer": 3
+      },
+      {
+        "num": 4,
+        "question": "After a restoration, truing and dressing of instruments was planned. Which of the following best describes the purpose of the dressing procedure?",
+        "choices": [
+          "Removal of clogged particles",
+          "Promotion of blinding",
+          "Prevention of eccentricity and run-out of the instrument",
+          "Enlargement of the working size and shape"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 5,
+        "question": "A mandibular first molar is being evaluated during endodontic treatment. The patient presents with crowding and unusual canal configuration. On clinical and radiographic examination, the tooth shows the presence of two separate mesial canals, a possible middle mesial canal, and an additional distolingual root (radix entomolaris). Which of the following best describes the observed anatomical variation?",
+        "choices": [
+          "Middle mesial canal and radix entomolaris",
+          "Middle mesial canal",
+          "C-shaped canal anatomy",
+          "Fused roots with single canal"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 6,
+        "question": "In which of the following conditions is the use of thermoplasticized obturation technique contraindicated?",
+        "choices": [
+          "Open apex",
+          "Presence of internal resorption",
+          "C-shaped canal",
+          "During backfilling procedures"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 7,
+        "question": "Which of the following is effective in restoring enamel bond strength of composite resin post-bleaching?",
+        "choices": [
+          "Sodium ascorbate",
+          "Citric acid",
+          "EDTA",
+          "Sodium bicarbonate"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 8,
+        "question": "Why is an ultrasonic instrument generally not preferred for root-end preparation?",
+        "choices": [
+          "It creates microcracks",
+          "It may lead to dentinal damage",
+          "It causes deep cavity formation",
+          "It can result in root-end perforation"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 9,
+        "question": "Which of the following is an accessory cusp commonly found on a mandibular molar?",
+        "choices": [
+          "Cusp of Carabelli",
+          "Metacone",
+          "Parastylid",
+          "Protostylid"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 10,
+        "question": "The mesiolingual developmental groove is a distinguishing anatomical feature of which premolar?",
+        "choices": [
+          "Maxillary first premolar",
+          "Maxillary second premolar",
+          "Mandibular first premolar",
+          "Mandibular second premolar"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 11,
+        "question": "Identify the age of the patient based on the image:",
+        "choices": [
+          "8 yrs +/- 9month",
+          "2 yrs +/- 9 month",
+          "5 yrs",
+          "11 yrs"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 12,
+        "question": "In the provided image, which stages of amelogenesis are represented by the regions labeled as 5 and 6?",
+        "choices": [
+          "Morphogenic",
+          "Organizing",
+          "Protective",
+          "Maturative"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 13,
+        "question": "Identify the structure marked with red in the given image:",
+        "choices": [
+          "Enamel niche",
+          "Enamel knot",
+          "Enamel cord",
+          "Enamel organ"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 14,
+        "question": "Which type of enamel offers the greatest resistance to cutting when using a bladed hand instrument?",
+        "choices": [
+          "Prismless enamel",
+          "Cervical enamel",
+          "Regular enamel",
+          "Gnarled enamel"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 15,
+        "question": "Which of the following statements is correct regarding the image shown under polarized light?",
+        "choices": [
+          "Cementum overlapping enamel in a decalcified section",
+          "Cementum overlapping enamel in a ground section under polarized light",
+          "CEJ butt joint in a decalcified section",
+          "CEJ butt joint in a ground section under polarized light"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 16,
+        "question": "In relation to the temporomandibular joint (TMJ), which muscle is primarily responsible for executing the power stroke during mastication?",
+        "choices": [
+          "Superior head of lateral pterygoid",
+          "Inferior head of lateral pterygoid",
+          "Masseter",
+          "Temporalis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 17,
+        "question": "Von Ebner’s glands are classified as which type of salivary gland?",
+        "choices": [
+          "Mixed",
+          "Mucous",
+          "Serous",
+          "Submandibular"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 18,
+        "question": "Odland bodies found in the stratum spinosum are modified form of:",
+        "choices": [
+          "Mitochondria",
+          "Lysosomes",
+          "Lamellar bodies",
+          "Ribosomes"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 19,
+        "question": "In which layer of the epidermis are Merkel cells most commonly found?",
+        "choices": [
+          "Stratum spinosum",
+          "Stratum basale",
+          "Stratum corneum",
+          "Stratum granulosum"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 20,
+        "question": "Cri du chat syndrome is associated with a deletion on which part of a chromosome?",
+        "choices": [
+          "Chromosome 5q arm",
+          "Chromosome 15p arm",
+          "Chromosome 15q arm",
+          "Chromosome 5p arm"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 21,
+        "question": "If a mother is a carrier for an autosomal recessive condition and the father is a normal healthy male, what is the expected inheritance pattern in their children?",
+        "choices": [
+          "50% carriers, 50% healthy",
+          "25% carriers, 75% healthy",
+          "25% affected, 50% carriers, 25% healthy",
+          "100% healthy"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 22,
+        "question": "A child presents with rapidly growing jaw swelling. A lymph node biopsy shows a \"starry sky appearance\" on histology. Which of the following markers is most associated with this condition?",
+        "choices": [
+          "Notch gene",
+          "P53 mutation",
+          "t(8;14) translocation",
+          "Philadelphia chromosome"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 23,
+        "question": "The functionally generated pathway (FGP) technique is based on which of the following occlusal principles?",
+        "choices": [
+          "Static occlusion",
+          "Dynamic occlusion",
+          "Centric occlusion",
+          "Protrusive movement"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 24,
+        "question": "In a long-standing completely edentulous patient, continuous resorption of the mandibular ridge may result in which of the following complications?",
+        "choices": [
+          "Alveolar ridge becomes more convex, thereby improving support",
+          "Mylohyoid muscle attachments move anteriorly, leading to anterior dislodgment of the denture",
+          "Mental foramen shifts closer to the crest of the ridge, becoming vulnerable to pressure",
+          "Mandibular ridge becomes narrower posteriorly"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 25,
+        "question": "While cementing an all-ceramic bridge, the chair side assistant was accidentally exposed to hydrofluoric etchant. Which of the following should be used as an antidote?",
+        "choices": [
+          "Sodium bicarbonate gel",
+          "Potassium hydroxide gel",
+          "Calcium hydroxide gel",
+          "Calcium gluconate gel"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 26,
+        "question": "Resin bonded FPD (Maryland & Virginia) are not indicated in patients with:",
+        "choices": [
+          "Open bite",
+          "Deep bite",
+          "Cross bite",
+          "Bilateral cross bite"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 27,
+        "question": "Which of the following rest eliminates the need for the placement of clasp arm buccally?",
+        "choices": [
+          "Intracoronal rest",
+          "Interproximal rest",
+          "Extended occlusal rest",
+          "Auxiliary rest"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 28,
+        "question": "While preparing the rest seat for a molar, the marginal ridge is reduced by 2mm to accommodate for the width of rest and the line angles are rounded in order to",
+        "choices": [
+          "Allow better distribution of vertical forces",
+          "Reduce impaction of food",
+          "Reduce chances of fracture of metal at rest",
+          "5ppm"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 29,
+        "question": "A 50 year old patient with Kennedy’s Class III partially edentulous span needs a cast partial denture. What will be the nature of support for this prosthesis?",
+        "choices": [
+          "Tooth supported",
+          "Bilateral distal extension",
+          "Tooth tissue supported",
+          "Unilateral distal extension"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 30,
+        "question": "A 45-year-old female is missing teeth 14– 18 and 24–28. Which special impression technique will be used for this Kennedy’s Class I situation?",
+        "choices": [
+          "Mucocompressive",
+          "Open mouth",
+          "Close mouth",
+          "Altered cast technique"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 31,
+        "question": "A 3-year-old child presents with jaw pain and swelling, diagnosed as an apical abscess. The child has a known severe allergy to penicillin. Which antibiotic should be preferred for treatment in this case?",
+        "choices": [
+          "Cefuroxime",
+          "Clindamycin",
+          "Amoxicillin",
+          "Erythromycin"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 32,
+        "question": "A female patient presents with white, curd- like lesions on the buccal mucosa. A biopsy confirms the diagnosis of oral thrush. Which is the most appropriate topical antifungal treatment?",
+        "choices": [
+          "Clotrimazole",
+          "Neomycin",
+          "Fluconazole",
+          "Griseofulvin"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 33,
+        "question": "A patient with a history of epilepsy is undergoing dental treatment and is currently on carbamazepine therapy. Which of the following drugs should be avoided due to the risk of increased carbamazepine toxicity?",
+        "choices": [
+          "Tetracycline",
+          "Amoxicillin",
+          "Tramadol",
+          "Erythromycin"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 34,
+        "question": "Which of the following antibiotic combinations is most effective for treating an anaerobic bacterial infection?",
+        "choices": [
+          "Penicillin plus cephalosporins",
+          "Tetracycline plus azithromycin",
+          "Metronidazole plus clindamycin",
+          "Piperacillin plus cefoxitin"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 35,
+        "question": "Which of the following drugs, effective in the treatment of refractory periodontitis, exerts its action by targeting the 30S ribosomal subunit?",
+        "choices": [
+          "Tetracycline",
+          "Amoxicillin",
+          "Streptomycin",
+          "Clindamycin"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 36,
+        "question": "Which of the following antidiabetic medications is most commonly associated with euglycemic diabetic ketoacidosis (DKA)?",
+        "choices": [
+          "Metformin",
+          "Sulfonylureas",
+          "Empagliflozin",
+          "Alpha-glucosidase inhibitors"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 37,
+        "question": "A patient presents after consuming 10 tablets of paracetamol in a suspected overdose. Which of the following is the appropriate antidote?",
+        "choices": [
+          "Naloxone",
+          "N-acetylcysteine",
+          "Pralidoxime",
+          "Nalmefene"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 38,
+        "question": "A patient presents with sudden, brief episodes of electric shock-like pain over the right midface, each lasting a few seconds. No local pathology is identified .Which of the following medications is most appropriate for management?",
+        "choices": [
+          "Sumatriptan",
+          "Baclofen",
+          "Gabapentin",
+          "Acetaminophen"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 39,
+        "question": "A patient with treatment-resistant schizophrenia is prescribed a medication known to carry a risk of agranulocytosis. Which of the following drugs is most likely responsible?",
+        "choices": [
+          "Haloperidol",
+          "Clozapine",
+          "Olanzapine",
+          "Risperidone"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 40,
+        "question": "In dentistry, oxidized cellulose is primarily used for which of the following purposes?",
+        "choices": [
+          "Styptic agent",
+          "Antibacterial agent",
+          "Local anesthetic",
+          "Tissue adhesive"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 41,
+        "question": "While treating a patient for caries the dentist switched from air rotor to spoon excavator. This is an example of:",
+        "choices": [
+          "Desensitisation",
+          "Omission",
+          "Negative reinforcement",
+          "Positive reinforcement"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 42,
+        "question": "Which theory of child psychology is represented by the model shown in the image?",
+        "choices": [
+          "Psychosexual theory by Sigmund Freud",
+          "Classical conditioning by Ivan Pavlov",
+          "Cognitive theory by Jean Piaget",
+          "Hierarchy of needs by Maslow"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 43,
+        "question": "A 3-year-old child presents with a dmft score of 4. Based on this finding, how would you classify the type of dental caries?",
+        "choices": [
+          "Rampant caries",
+          "Nursing bottle caries",
+          "Moderate Early Childhood Caries (ECC)",
+          "Severe Early Childhood Caries (ECC)"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 44,
+        "question": "Why is cavity preparation in primary teeth kept shallower than in permanent teeth?",
+        "choices": [
+          "Enamel is thicker in primary teeth",
+          "Dentin is more calcified",
+          "Pulp horns are located higher and closer to the surface",
+          "Roots are widely divergent"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 45,
+        "question": "A 4.5-year-old child presents 6 months after trauma to tooth 51, which now appears discolored. What is the most appropriate treatment?",
+        "choices": [
+          "Indirect pulp capping (IPC)",
+          "Pulpectomy",
+          "Pulpotomy",
+          "Extraction"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 46,
+        "question": "A child presents with discolored teeth. The mother reports frequent night-time bottle feeding. What is the most likely diagnosis?",
+        "choices": [
+          "Rampant caries",
+          "Severe caries",
+          "Mild caries",
+          "Moderate caries"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 47,
+        "question": "A 7-year-old child has undergone extraction of the primary second molar. What should be done regarding space management?",
+        "choices": [
+          "Maintain space until premolareruption",
+          "Maintain space until canine eruption",
+          "No space maintainer is needed",
+          "Reduce space to fit the premolar"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 48,
+        "question": "A 9-year-old child suffered trauma leading to the avulsion of the upper left central incisor. Before reaching the dental clinic, in which of the following storage media should the tooth ideally be kept to preserve periodontal ligament vitality?\"",
+        "choices": [
+          "Saliva",
+          "Saline",
+          "Milk",
+          "Tap water"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 49,
+        "question": "A 4.5-year-old child presents to the dental clinic with a discolored primary maxillary central incisor (tooth 51). The child has a history of trauma 6 months ago and is currently asymptomatic. What is the most appropriate treatment in this case?",
+        "choices": [
+          "Indirect Pulp Capping (IPC)",
+          "Pulpotomy",
+          "Extraction",
+          "Pulpectomy"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 50,
+        "question": "A patient presents with a complicated crown fracture. The tooth is vital and has an open apex. What is the most appropriate treatment?",
+        "choices": [
+          "Indirect Pulp Capping (IPC)",
+          "Pulpotomy",
+          "Pulpectomy",
+          "Extraction"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 51,
+        "question": "A 15-year-old patient presents with a history of trauma to the upper right central incisor (tooth 11) sustained 5 years ago. The tooth is tender on percussion. Intraoral periapical radiograph reveals an open apex with a 3 mm wide apical foramen, thin dentinal walls, and the presence of periradicular radiolucency. Pulp sensibility tests show a negative response for teeth 12, 11, and 21. Additionally, a mesiodens is present in the anterior maxillary region. Which of the following is not an appropriate treatment approach for tooth 11?",
+        "choices": [
+          "Apexogenesis",
+          "Regenerative endodontic procedure",
+          "Apexification",
+          "Surgical approach"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 52,
+        "question": "A 4.5-year-old child presents to the dental clinic with a discolored primary maxillary central incisor (tooth 51). The child has a history of trauma 6 months ago and is currently asymptomatic. What is the most appropriate treatment in this case?",
+        "choices": [
+          "Indirect Pulp Capping (IPC)",
+          "Pulpotomy",
+          "Extraction",
+          "Pulpectomy"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 53,
+        "question": "A 1-day-old newborn is brought to the OPD with a tooth-like structure in the oral cavity. What is the appropriate line of treatment?",
+        "choices": [
+          "Extract the natal tooth",
+          "Do not treat the natal tooth if it is asymptomatic",
+          "Extract the neonatal tooth",
+          "Do not treat the neonatal tooth if it is asymptomatic"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 54,
+        "question": "A 7-year-old child has had their primary second molar extracted. What is the most appropriate space management strategy?",
+        "choices": [
+          "Maintain the space until the premolar erupts",
+          "Maintain the space until the canine erupts",
+          "No space maintainer is required",
+          "Reduce the space to allow premolar accommodation"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 55,
+        "question": "A 5 year old child has his primary second molar missing bilaterally. Which space maintainer would be indicated in this case:",
+        "choices": [
+          "Unilateral band and loop",
+          "Bilateral band and loop",
+          "Lingual arch",
+          "Removable acrylic space maintainer"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 56,
+        "question": "In the diagram, the area marked with an 'X' represents a specific anatomical landmark. Which of the following best describes its characteristic feature?",
+        "choices": [
+          "Mucogingival junction that remains stationary throughout life",
+          "Mucogingival junction that shifts position after the age of 14",
+          "Its function is not clearly understood",
+          "It increases in size with age"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 57,
+        "question": "Predominant organisms in subgingival plaque :",
+        "choices": [
+          "T. Forsythia",
+          "T. Denticola and p. Gingivalis",
+          "A.a comitans and fusobacterium",
+          "Prevotella intermedia"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 58,
+        "question": "In which of the following tissues or fluids are β-defensins 1 and 2 not present?",
+        "choices": [
+          "Saliva",
+          "Junctional epithelium",
+          "Sulcular epithelium",
+          "Connective tissue"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 59,
+        "question": "What is the nature of the relationship between age and periodontitis?",
+        "choices": [
+          "Age acts as an etiological factor",
+          "Age has no association with periodontitis",
+          "Age serves as a background characteristic",
+          "Age functions as a risk marker"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 60,
+        "question": "In which location is brushite most commonly found within dental calculus?",
+        "choices": [
+          "Subgingival calculus of the mandibular anterior region",
+          "Supragingival calculus of the mandibular anterior region",
+          "Supragingival calculus of the mandibular posterior region",
+          "Subgingival calculus of the mandibular posterior region"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 61,
+        "question": "Which adhesion molecules are involved in the initial lesion of gingivitis?",
+        "choices": [
+          "Intercellular ICAM-1 & E-selectin",
+          "Intracellular ICAM-1 & E-selectin",
+          "PECAM-1 & P-selectin",
+          "VCAM-1 & L-selectin"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 62,
+        "question": "A 12-year-old girl presents with erythematous, generalized marginal gingivitis. There is no bleeding on probing, but cleft formation is noted. Blood tests reveal an abnormal neutrophil count. What is the most likely diagnosis?",
+        "choices": [
+          "Pre-pubertal periodontitis",
+          "Neutropenia",
+          "Chronic periodontitis",
+          "Localized aggressive periodontitis"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 63,
+        "question": "Which of the following medications is most commonly linked to the occurrence of fibrous gingival enlargement?",
+        "choices": [
+          "Nifedipine",
+          "Acetaminophen",
+          "Amoxicillin",
+          "Tranexamic acid"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 64,
+        "question": "A patient with fair oral hygiene, who brushes twice daily, complains of persistent bad breath. She had received treatment for halitosis a month ago. Currently, her organoleptic score is 0, tongue and tooth coat score is 1, and there is no evidence of caries. What is the most likely diagnosis?",
+        "choices": [
+          "Pseudohalitosis",
+          "Halitophobia",
+          "Intraoral halitosis",
+          "Extraoral halitosis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 65,
+        "question": "Which of the following statements regarding chronic periodontitis is true?",
+        "choices": [
+          "Gingival inflammation is a feature of chronic periodontitis",
+          "Attachment loss in chronic periodontitis is reversible",
+          "Attachment loss in chronic periodontitis is irreversible",
+          "Both 1 and 3"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 66,
+        "question": "A patient presents with tooth mobility in the mandibular posterior region. Radiographic examination reveals a mirror-like pattern of bone loss. What is the most likely diagnosis?",
+        "choices": [
+          "Localized aggressive gingivitis",
+          "Generalized aggressive gingivitis",
+          "NOMA",
+          "ANUG (Acute Necrotizing Ulcerative Gingivitis)"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 67,
+        "question": "What is the minimum recommended distance between two dental implants placed in an edentulous ridge to ensure optimal bone health and implant success?",
+        "choices": [
+          "3 mm",
+          "2 mm",
+          "1.5 mm",
+          "1 mm"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 68,
+        "question": "Which of the following is an appropriate non- parametric alternative to the paired t-test for analyzing paired data?",
+        "choices": [
+          "Fisher’s Exact Test",
+          "Wilcoxon Signed-Rank Test",
+          "F test",
+          "Z-test"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 69,
+        "question": "Which of the following is an example of discrete data?",
+        "choices": [
+          "Hemoglobin level in blood",
+          "Age in years",
+          "Temperature in degrees Fahrenheit",
+          "DMFT total score"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 70,
+        "question": "Which of the following values best represents the proportion of data within 2 standard deviations in a normal distribution?",
+        "choices": [
+          "0.90",
+          "0.68",
+          "0.95",
+          "0.93"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 71,
+        "question": "Which of the following is considered a type of experimental research?",
+        "choices": [
+          "Observational data trends",
+          "Systematic review",
+          "Documentation studies",
+          "Clinical trial"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 72,
+        "question": "Which method involves targeted monitoring of specific health conditions in a selected population group?",
+        "choices": [
+          "Monitoring",
+          "Sentinel surveillance",
+          "Active surveillance",
+          "Passive surveillance"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 73,
+        "question": "A study reports different hospital admission rates for various diseases, potentially affecting the observed association. What type of bias does this represent?",
+        "choices": [
+          "Confounding bias",
+          "Recall bias",
+          "Berkesonian bias",
+          "Selection bias"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 74,
+        "question": "What is the recommended working force applied when using a CPITN probe?",
+        "choices": [
+          "Less than 20 grams",
+          "Less than 10 grams",
+          "Less than 5 grams",
+          "Less than 15 grams"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 75,
+        "question": "The Galagan and Vermillion formula for determining optimal fluoride concentration in drinking water takes into account body weight and which of the following factors?",
+        "choices": [
+          "Age",
+          "Height",
+          "Climatic conditions",
+          "Gender"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 76,
+        "question": "Clinically, how can one differentiate between a white spot lesion of early caries and a hypoplastic lesion?",
+        "choices": [
+          "White spots of early caries remain unchanged after hydration, while hypoplastic lesions disappear.",
+          "White spots of early caries disappear after hydration, whereas hypoplastic lesions remain unchanged.",
+          "Both early caries and hypoplastic lesions disappear after hydration.",
+          "Both early caries and hypoplastic lesions remain unchanged after hydration."
+        ],
+        "answer": 2
+      },
+      {
+        "num": 77,
+        "question": "Which of the following is considered a caries- promoting mineral?",
+        "choices": [
+          "Selenium",
+          "Vanadium",
+          "Lead",
+          "Molybdenum"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 78,
+        "question": "Which of the following options correctly lists the 5 A’s of tobacco cessation counselling?",
+        "choices": [
+          "Ask, Advise, Assess, Assist, Arrange",
+          "Advise, Assess, Assist, Arrange, Ask",
+          "Assess, Assist, Ask, Advise, Arrange",
+          "Adapt, Ask, Assess, Arrange, Advise, Assist"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 79,
+        "question": "Barefoot doctors are an example of which of the following?",
+        "choices": [
+          "Using appropriate technology",
+          "Community participation",
+          "Creating supportive environment",
+          "Developing personal skills"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 80,
+        "question": "What is the correct difference between adsorption and absorption?",
+        "choices": [
+          "Adsorption occurs with solids and liquids, while absorption occurs with gases",
+          "Adsorption is a surface phenomenon, whereas absorption involves diffusion of a substance into the bulk or volume of the material",
+          "Adsorption depends on surface texture, while absorption depends on surface energy",
+          "Adsorption refers to coating, while absorption refers to chemical reaction"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 81,
+        "question": "Arrange the following elastomeric impression materials in decreasing order of their linear contraction:",
+        "choices": [
+          "CS > PS > PE > AS",
+          "AS > PE > PS > CS",
+          "PE > CS > AS > PS",
+          "PS > AS > PE > CS"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 82,
+        "question": "A clinician observes that the addition silicone impression material is not setting properly. Upon inquiry, it is found that the assistant handled the material while wearing latex gloves. Which of the following statements is true regarding this situation?",
+        "choices": [
+          "Hydroxyl ions which are released retard the reaction",
+          "Sulfur released from gloves, acts as poison to platinum, slowing the reaction",
+          "Water powder ratio is incorrect",
+          "Alcohol is released which changes the setting time"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 83,
+        "question": "Which of the following materials require a hardening solution?",
+        "choices": [
+          "Agar",
+          "ZOE paste",
+          "Impression plaster",
+          "Impression compound"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 84,
+        "question": "A clinician is rehabilitating the lower left quadrant with a 3-unit metal-ceramic bridge and the patient exhibits a pronounced gag reflex. Which elastomeric impression material would be most appropriate to minimize discomfort?",
+        "choices": [
+          "Addition silicone",
+          "Condensation silicone",
+          "Polyether",
+          "Polysulfide"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 85,
+        "question": "The \"brush heap\" appearance is characteristic of which of the following dental materials?",
+        "choices": [
+          "Condensation silicone",
+          "Alginate",
+          "Addition silicone",
+          "Agar"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 86,
+        "question": "Which of the following materials exhibits the lowest thermal expansion at high temperatures?",
+        "choices": [
+          "Fused silica",
+          "Quartz",
+          "Cristobalite",
+          "Tridymite"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 87,
+        "question": "Beryllium and gallium are commonly incorporated into base metal alloys. What adverse effect can these elements cause?",
+        "choices": [
+          "Cytotoxicity",
+          "Carcinoma",
+          "Genotoxicity",
+          "Hypersensitivity"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 88,
+        "question": "The concept of specific heat in dental materials is most relevant to which of the following processes?",
+        "choices": [
+          "Spruing",
+          "Casting",
+          "Annealing",
+          "Investing"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 89,
+        "question": "Which of the following is considered a disadvantage of inlay wax?",
+        "choices": [
+          "High thermal expansion",
+          "Controlled flow",
+          "Rigidity",
+          "Specific heat"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 90,
+        "question": "In electroforming process, to obtain an electroformed die, what is the rationale for metallizing using silver?",
+        "choices": [
+          "Make the die abrasion resistant",
+          "Make the die hard",
+          "Promote conduction of electric current",
+          "Make the die smooth"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 91,
+        "question": "A 30-year-old male patient received an all- ceramic crown on a maxillary anterior tooth. He returns the next day reporting that his family noticed the crown appears bluish. What is the most likely reason for this?",
+        "choices": [
+          "Dentist did shade selection in natural sunlight",
+          "Shade selection in fluorescent light with red-yellow intensity",
+          "Shade selection in fluorescent light with blue-green intensity",
+          "Shade selection done in incandescent blue-green light"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 92,
+        "question": "Which of the following is correct with regards to finishing and polishing of ceramic restorations:",
+        "choices": [
+          "Apply overglaze or natural glaze before contouring and finishing",
+          "Apply overglaze or natural glaze before contouring, finishing and polishing",
+          "Apply overglaze or natural glaze after contouring, finishing and polishing",
+          "Apply overglaze on natural glaze after contouring"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 93,
+        "question": "Prior to cementing an all ceramic crown, the prepared tooth should be cleaned with:",
+        "choices": [
+          "Glycerin based pumice",
+          "Water based pumice",
+          "Fluoridated pumice",
+          "Non-fluoridated pumice"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 94,
+        "question": "A dentist bonded a composite resin restoration on a maxillary anterior tooth. Which of the following bonded abrasives would provide the most durable and optimal polishing outcome?",
+        "choices": [
+          "Rubber",
+          "Resin",
+          "Sintered",
+          "Vitreous"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 95,
+        "question": "Why do metallic restorations appear radiopaque or opaque in imaging?",
+        "choices": [
+          "Protons in the nucleus absorb light",
+          "Free electrons absorb light energy",
+          "Protons and neutrons prevent light transmission",
+          "Neutrons in the nucleus absorb light"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 96,
+        "question": "Which radiographic principle is used to determine the spatial position of an object in the jaw using two intraoral radiographs taken at different angles?",
+        "choices": [
+          "Paralleling technique",
+          "Cieszynski’s rule",
+          "Clark’s rule",
+          "Bisecting angle technique"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 97,
+        "question": "Identify the X-ray view shown in the image below, characterized by a 30° angulation and projection used primarily for visualizing fractures of the mandibular condyle and ramus.",
+        "choices": [
+          "Waters view",
+          "Reverse Towne view",
+          "Submentovertex (SMV) view",
+          "Anteroposterior (AP) view"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 98,
+        "question": "Which radiographic view is most appropriate for evaluating a nasal bone fracture?",
+        "choices": [
+          "Intra-nasal radiograph",
+          "Reverse Towne’s view",
+          "Orthopantomogram (OPG)",
+          "True lateral view"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 99,
+        "question": "Which radiographic view is most appropriate for diagnosing a zygomatic bone fracture?",
+        "choices": [
+          "Waters' view",
+          "Submentovertex (SMV) view",
+          "Lateral view",
+          "Reverse Towne's view"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 100,
+        "question": "How does the maxillary anterior suture typically appear on a radiograph?",
+        "choices": [
+          "As a radiopaque line",
+          "As a radiolucent line between two radiopaque borders",
+          "As an hourglass-shaped radiopacity",
+          "As a completely radiolucent band without margins"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 101,
+        "question": "What is the primary function of pulmonary surfactant?",
+        "choices": [
+          "Facilitates gas exchange",
+          "Increases surface tension in alveoli",
+          "Prevents alveolar collapse",
+          "Promotes mucociliary clearance"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 102,
+        "question": "Which cells in the lungs give rise to heart failure cells?",
+        "choices": [
+          "Macrophages",
+          "Lymphocytes",
+          "Pneumocytes",
+          "Endothelial cells"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 103,
+        "question": "Which part of the nephron secretes uromodulin?",
+        "choices": [
+          "Distal convoluted tubule (DCT)",
+          "Proximal convoluted tubule (PCT)",
+          "Ascending loop of Henle",
+          "Descending loop of Henle"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 104,
+        "question": "Which of the following changes will increase both glomerular filtration rate (GFR) and filtration fraction?",
+        "choices": [
+          "Constriction of the afferent arteriole",
+          "Constriction of the efferent arteriole",
+          "Dilation of the afferent arteriole",
+          "Dilation of the efferent arteriole"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 105,
+        "question": "Which type of nerve fibers is primarily responsible for transmitting referred pain?",
+        "choices": [
+          "A-delta fibers",
+          "A-gamma fibers",
+          "A-beta fibers",
+          "C fibers"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 106,
+        "question": "A patient exhibits fluent speech that includes nonsensical neologisms and impaired comprehension, indicative of aphasia. Which brain region is most likely affected?",
+        "choices": [
+          "Broca's area",
+          "Angular gyrus",
+          "Wernicke's area",
+          "Arcuate fasciculus"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 107,
+        "question": "A patient reports with dental crowding and small-sized teeth. On clinical examination, there is mixed dentition and one tooth fewer than expected. One of the mandibular incisors appears enlarged. Radiographic examination reveals the presence of two crowns, a single pulp chamber, and one root with two canals. What is the most likely diagnosis?",
+        "choices": [
+          "Gemination",
+          "Fusion",
+          "Macrodontia",
+          "Germination"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 108,
+        "question": "A patient presents with a combination of the following signs: lower lip swelling, facial nerve palsy, and a tongue with fissures. Which syndrome is most likely?",
+        "choices": [
+          "Pierre Robin sequence",
+          "Parry-Romberg syndrome",
+          "Melkersson-Rosenthal syndrome",
+          "Guillain-Barré syndrome"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 109,
+        "question": "A patient presents with a bird-like facial appearance, micrognathia, cleft palate, and glossoptosis. These clinical features are characteristic of which syndrome?",
+        "choices": [
+          "Treacher Collins syndrome",
+          "Pierre Robin sequence",
+          "Parry-Romberg syndrome",
+          "Melkersson-Rosenthal syndrome"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 110,
+        "question": "A child presents with seizures, mental retardation, and reddish papules over the face (fibroangiomas). What is the most likely diagnosis?",
+        "choices": [
+          "Sturge-Weber Syndrome",
+          "Tuberous Sclerosis",
+          "Neurofibromatosis Type 1",
+          "Lennox-Gastaut Syndrome"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 111,
+        "question": "A 55-year-old male presents with pain and swelling in the lower jaw. On clinical examination, tenderness is noted over the left angle and body of the mandible, along with mild bucco-lingual cortical expansion. An orthopantomogram (OPG) reveals the radiographic findings shown. What is the most likely diagnosis?",
+        "choices": [
+          "Ossifying fibroma",
+          "Ameloblastoma",
+          "Osteoblastoma",
+          "Odontogenic keratocyst"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 112,
+        "question": "A 32-year-old female with a long-standing history of tobacco chewing since the age of 14 presents with restricted mouth opening. Clinical examination reveals no oral ulcers. What is the most probable diagnosis?",
+        "choices": [
+          "Oral submucous fibrosis",
+          "Lichen planus",
+          "Oral thrush",
+          "Carcinoma of the buccal mucosa"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 113,
+        "question": "Benign tumor of gingiva:",
+        "choices": [
+          "Lymphoma",
+          "SSC",
+          "Melanoma",
+          "Papilloma"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 114,
+        "question": "\"Tram-line\" intracranial calcifications seen on imaging are characteristic of which of the following conditions?",
+        "choices": [
+          "Treacher Collins syndrome",
+          "Sturge-Weber syndrome",
+          "Tuberous sclerosis",
+          "Neurofibromatosis type 1"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 115,
+        "question": "Which of the following oral potentially malignant disorders carries the highest risk of malignant transformation?",
+        "choices": [
+          "Oral Submucous Fibrosis",
+          "Leukoplakia",
+          "Erythroplakia",
+          "Lichen Planus"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 116,
+        "question": "A radiolucent lesion is found adjacent to the root of a non-carious, vital tooth during routine imaging. What is the most likely diagnosis?",
+        "choices": [
+          "Periapical cyst",
+          "Lateral periodontal cyst",
+          "Dentigerous cyst",
+          "Gorlin cyst (Calcifying odontogenic cyst)"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 117,
+        "question": "A child presents with a painless, bluish, cyst- like swelling on the floor of the mouth near the sublingual gland. What is the best treatment?",
+        "choices": [
+          "Aspiration",
+          "Marsupialization",
+          "Excision of the swelling",
+          "Excision of the sublingual gland"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 118,
+        "question": "A 16-year-old female presents with an unerupted maxillary canine. Radiographic examination reveals a well-defined unilocular radiolucency surrounding the crown of the impacted tooth. Histopathology shows duct- like structures and eosinophilic material in the connective tissue. What is the most likely diagnosis?",
+        "choices": [
+          "Adenomatoid Odontogenic Tumor",
+          "Calcifying Epithelial Odontogenic Tumor",
+          "Ameloblastoma",
+          "Dentinogenic Ghost Cell Tumor"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 119,
+        "question": "A 55-year-old male presents with a slow- growing, painless swelling in the parotid region. FNAC confirms the diagnosis of pleomorphic adenoma. What is the most appropriate treatment?",
+        "choices": [
+          "Total parotidectomy with facial nerve sacrifice",
+          "Local excision",
+          "Core needle biopsy and observation",
+          "Superficial parotidectomy"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 120,
+        "question": "A 23-year-old male presents with pain and swelling in the floor of the mouth, which worsens during meals. Radiographic examination shows a radiopaque mass in the submandibular salivary duct. What is the most likely diagnosis?",
+        "choices": [
+          "Antrolithiasis",
+          "Rhinolithiasis",
+          "Sialolithiasis",
+          "Sialometaplasia"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 121,
+        "question": "Kuttner tumor, which presents as a benign inflammatory enlargement of the submandibular salivary gland, is also known as:",
+        "choices": [
+          "Sialometaplasia of the submandibular salivary gland",
+          "Adenoid cystic carcinoma of the submandibular salivary gland",
+          "Lymphoepithelioma of the submandibular salivary gland",
+          "Myoepithelioma of the submandibular salivary gland"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 122,
+        "question": "A wedge-shaped lesion is seen on the buccal cervical area of a premolar with no signs of decay. Which is the most likely cause?",
+        "choices": [
+          "Abrasion",
+          "Erosion",
+          "Abfraction",
+          "Attrition"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 123,
+        "question": "A male patient presented to the clinic complaining of heavy occlusal forces. On examination, wedge-shaped lesions were observed on the cervical region of the facial surfaces of the maxillary premolars. What is the most likely diagnosis?",
+        "choices": [
+          "Abfraction",
+          "Erosion",
+          "Abrasion",
+          "GERD"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 124,
+        "question": "Which bacterium is primarily responsible for initiating root caries?",
+        "choices": [
+          "Streptococcus mutans",
+          "Actinomyces viscosus",
+          "Staphylococcus aureus",
+          "Lactobacillus acidophilus"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 125,
+        "question": "A child presents with increased salivation, premature loss of teeth, patchy hair loss, and skin rashes. Which of the following is the most likely cause?",
+        "choices": [
+          "Fluoride toxicity",
+          "Mercury toxicity",
+          "Arsenic toxicity",
+          "Zinc toxicity"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 126,
+        "question": "A patient requires tooth extraction in an area that has previously received radiation therapy. What is the most serious complication to be concerned about in this case?",
+        "choices": [
+          "Pathological fracture",
+          "Alveolar osteitis (dry socket)",
+          "Osteoradionecrosis",
+          "Delayed wound healing"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 127,
+        "question": "A 40-year-old male presents with recurrent painful oral ulcers, ocular inflammation, and is found to be HLA-B51 positive on genetic testing. Which of the following conditions best explains this presentation?",
+        "choices": [
+          "Sweet’s syndrome",
+          "Behçet’s syndrome",
+          "MAGIC syndrome",
+          "Systemic lupus erythematosus"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 128,
+        "question": "A 60-year-old female presents with painful ulcerations in the oral and vaginal mucosa, along with conjunctivitis and adhesions between the palpebral and bulbar conjunctiva. Histopathological examination reveals a cleft between the epithelium and connective tissue. Which of the following is the most likely diagnosis that fits both presentations?",
+        "choices": [
+          "Pemphigus Vulgaris",
+          "Mucous membrane pemphigoid",
+          "Paraneoplastic Pemphigus",
+          "Lichen Planus"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 129,
+        "question": "Which of the following features helps differentiate Crohn’s disease from ulcerative colitis?",
+        "choices": [
+          "Commonly associated with the colon",
+          "Confined to the colon and rectum",
+          "Superficial mucosal inflammation",
+          "Presence of skip lesions"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 130,
+        "question": "A 50-year-old immunocompromised male (CD4 count < 200) presents with a white, non-scrapable lesion on the lateral border of the tongue. What is the most likely causative agent?",
+        "choices": [
+          "Epstein-Barr virus",
+          "Cytomegalovirus",
+          "Candida albicans",
+          "Human papillomavirus"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 131,
+        "question": "A child presents with bilateral cheek pain for the past 5 days. Clinical examination reveals bilateral parotid gland enlargement and tenderness. Serum investigations show elevated levels of lipase and amylase. What is the most likely diagnosis?",
+        "choices": [
+          "Mumps",
+          "HIV",
+          "Measles",
+          "Bacterial parotitis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 132,
+        "question": "A patient presents with neck swelling and pain. Intraoral examination reveals yellow- grey patches on the oral mucosa. Which of the following is the most likely diagnosis?",
+        "choices": [
+          "Measles",
+          "Erythema multiforme",
+          "Stevens-Johnson syndrome",
+          "Herpetic gingivostomatitis"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 133,
+        "question": "What is the most likely causative agent of this condition (oral hairy leukoplakia)?",
+        "choices": [
+          "Candida",
+          "Cytomegalovirus",
+          "Epstein-Barr Virus",
+          "Human Papillomavirus"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 134,
+        "question": "A patient with chronic renal failure presents with a non-scrapable white lesion on the tongue and buccal mucosa, which resolves after dialysis. What is the most likely diagnosis?",
+        "choices": [
+          "Candidiasis",
+          "Leukoplakia",
+          "Lichen planus",
+          "Uremic stomatitis"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 135,
+        "question": "A child repeatedly presents with joint swelling following minor trauma, which improves after receiving an injection. Laboratory tests reveal a BUN level greater than 300 mg/dL. What is the most likely diagnosis?",
+        "choices": [
+          "Thiamine deficiency",
+          "Candidiasis",
+          "Uremic stomatitis",
+          "Minor aphthous ulcer"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 136,
+        "question": "Which of the following conditions is most likely when bone marrow aspiration reveals an empty (hypocellular) bone marrow?",
+        "choices": [
+          "Aplastic anemia",
+          "Thalassemia",
+          "Pernicious anemia",
+          "Myelofibrosis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 137,
+        "question": "What is the typical shape of a bite mark left by a mandibular incisor?",
+        "choices": [
+          "Large round",
+          "Small triangular",
+          "Trapezoidal",
+          "Small rectangular"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 138,
+        "question": "A child experiences easy fatigue and calf muscle cramps during physical activity. This presentation is most likely due to a deficiency of which of the following enzymes involved in glycogen metabolism?",
+        "choices": [
+          "Glycogen synthase",
+          "Glucose-6-phosphatase",
+          "Myophosphorylase",
+          "Debranching enzyme"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 139,
+        "question": "MELAS (Mitochondrial Encephalomyopathy, Lactic Acidosis, and Stroke-like episodes) is primarily associated with a defect in which of the following?",
+        "choices": [
+          "Kerb’s cycle",
+          "Lipid metabolism",
+          "Cytochrome complex",
+          "Electron transport chain"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 140,
+        "question": "A child presents with muscle pain and swelling after exercise, along with fatigue and poor exercise tolerance. Lab tests show elevated creatine kinase, and biopsy reveals myophosphorylase deficiency. What is the most likely diagnosis?",
+        "choices": [
+          "Glucose-6-phosphatase deficiency",
+          "Pompe disease",
+          "McArdle disease",
+          "Cori disease"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 141,
+        "question": "Deficiency of which of the following nutrients is most commonly associated with demyelinating disease of the spinal cord?",
+        "choices": [
+          "Vitamin B12",
+          "Pantothenic acid",
+          "Folic acid",
+          "Niacin"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 142,
+        "question": "Casal's necklace is a clinical sign associated with the deficiency of which vitamin?",
+        "choices": [
+          "Cyanocobalamin",
+          "Pyridoxine",
+          "Riboflavin",
+          "Niacin"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 143,
+        "question": "Which of the following cellular organelles is chiefly responsible for packaging and sorting proteins and lipids into vesicles for transport to their final destinations within or outside the cell?",
+        "choices": [
+          "Rough endoplasmic reticulum",
+          "Lysosome",
+          "Golgi apparatus",
+          "Ribosome"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 144,
+        "question": "A patient with a persistent cough and fever tests positive for Bordetella pertussis. Which drug, acting on the 50S ribosomal subunit, is considered the treatment of choice?",
+        "choices": [
+          "Azithromycin",
+          "Tetracycline",
+          "Streptomycin",
+          "Penicillin"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 145,
+        "question": "A patient presents with an infected mandibular angle fracture. Which of the following bacteria is most commonly associated with infection in such cases?",
+        "choices": [
+          "Streptococcus pyogenes",
+          "Staphylococcus aureus",
+          "Pseudomonas aeruginosa",
+          "Streptococcus mutans"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 146,
+        "question": "Which hepatitis virus is associated with the highest mortality rate during pregnancy?",
+        "choices": [
+          "Hepatitis E",
+          "Hepatitis A",
+          "Hepatitis B",
+          "Hepatitis C"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 147,
+        "question": "A patient develops tingling in the hands, muscle cramps, and carpopedal spasm a few hours after undergoing parathyroid surgery. What is the most likely cause of these symptoms?",
+        "choices": [
+          "Hyperkalemia",
+          "Hyperparathyroidism",
+          "Hypocalcemia due to hypoparathyroidism",
+          "Metabolic alkalosis"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 148,
+        "question": "A patient presents 12 hours after sustaining trauma, with a wound that is grossly contaminated. What would be the most appropriate management approach in this case?",
+        "choices": [
+          "Thorough wound cleaning followed by primary closure",
+          "Cleaning and closure using a split- thickness skin graft",
+          "Primary closure with placement of a drain",
+          "Debridement with removal of necrotic tissue and leaving the wound open (no primary closure)"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 149,
+        "question": "A middle-aged patient is brought to the emergency department following a road traffic accident. The patient is found to be intoxicated, uncooperative, and unable to reliably report symptoms. No cervical spine tenderness is elicited on examination. What is the most appropriate initial step to prevent potential cervical spine injury in this situation?",
+        "choices": [
+          "Perform an MRI of the cervical spine",
+          "Obtain a CT scan of the cervical spine",
+          "Continue to monitor and reassess the patient",
+          "Apply a cervical collar immediately"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 150,
+        "question": "A patient presents with a gunshot wound to the face and is developing an expanding hematoma. What is the most appropriate immediate next step in management?",
+        "choices": [
+          "CT scan",
+          "Surgical exploration",
+          "Cricothyroidotomy",
+          "Nasotracheal intubation"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 151,
+        "question": "A child diagnosed with both cleft lip and cleft palate presents to your clinic. To support ideal speech development, when should the cleft palate surgery ideally be performed?",
+        "choices": [
+          "At 3 to 6 months of age",
+          "After the age of 5 years",
+          "Between 2 to 3 years of age",
+          "Between 9 to 18 months of age"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 152,
+        "question": "A patient presents with a midline neck swelling that moves on swallowing and with protrusion of the tongue. What is the first investigation of choice in this case?",
+        "choices": [
+          "Ultrasonography (USG)",
+          "Thyroid function tests",
+          "Fine Needle Aspiration Cytology (FNAC)",
+          "Magnetic Resonance Imaging (MRI)"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 153,
+        "question": "A patient presents with a longstanding, fluctuant swelling on the scalp. MRI reveals a mass filled with keratin. Which of the following is the most likely diagnosis?",
+        "choices": [
+          "Dermoid cyst",
+          "Epidermoid cyst",
+          "Sebaceous cyst",
+          "Pilar cyst"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 154,
+        "question": "A patient presents with a non-healing ulcer on the lateral border of the tongue persisting for six months. A biopsy confirms the diagnosis of squamous cell carcinoma. Among the following, which is considered the most critical prognostic factor in determining survival?",
+        "choices": [
+          "Tumor size",
+          "Depth of invasion",
+          "Perineural invasion",
+          "Histological grade"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 155,
+        "question": "A patient undergoes a unilateral neck dissection. Within 5 hours postoperatively, they develop acute neck pain and localized swelling. What is the most likely underlying cause of these symptoms?",
+        "choices": [
+          "Hemorrhage",
+          "Infection",
+          "Airway obstruction",
+          "Lymphatic leak"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 156,
+        "question": "In reconstructive surgery using free flaps, which of the following is the most common cause of flap failure?",
+        "choices": [
+          "Arterial thrombosis",
+          "Venous thrombosis",
+          "Anastomotic leakage",
+          "Postoperative infection"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 157,
+        "question": "A patient is brought to the emergency department following a road traffic accident. On examination, there is loss of fine touch and vibration sensation on the right side, and loss of pain and temperature sensation on the left side below the waist. What is the most probable diagnosis?",
+        "choices": [
+          "Brown-Sequard Syndrome",
+          "Paraplegia",
+          "Syringomyelia",
+          "Multiple Sclerosis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 158,
+        "question": "A patient fell from bed. On examination there is loss of complete vision from left eye. Which of the following structure is injured in this case?",
+        "choices": [
+          "Optic nerve",
+          "Optic chiasma",
+          "Optic tract",
+          "Ciliary body"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 159,
+        "question": "In a patient diagnosed with a peptic ulcer, which of the following medications is considered safe for pain relief?",
+        "choices": [
+          "Piroxicam",
+          "Diclofenac",
+          "Acetaminophen",
+          "Aspirin"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 160,
+        "question": "A patient presents with signs of acute kidney injury (AKI) following ingestion of a toxic substance. Which of the following is the most likely chemical responsible for the renal damage?",
+        "choices": [
+          "Melamine",
+          "Methanol",
+          "Ethyl alcohol",
+          "Benzyl alcohol"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 161,
+        "question": "A 6-year-old child with a known cardiac condition is started on intravenous heparin therapy. After a few hours, he develops gingival bleeding, and lab results reveal an elevated aPTT. Which of the following is the most appropriate antidote to reverse the effects of heparin?",
+        "choices": [
+          "Vitamin K",
+          "Fresh frozen plasma",
+          "Protamine sulphate",
+          "Desmopressin"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 162,
+        "question": "A patient reports with fatigue and pallor. Laboratory tests confirm iron deficiency anemia. A defect in which of the following iron transport proteins is most likely responsible for this condition?",
+        "choices": [
+          "Ferritin",
+          "Transferrin",
+          "Transthyretin",
+          "Hemosiderin"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 163,
+        "question": "What is the primary cause of post-extraction bleeding in a patient diagnosed with leukemia?",
+        "choices": [
+          "Elevated white blood cell count",
+          "Reduced clotting factors",
+          "Calcium deficiency",
+          "Low platelet count"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 164,
+        "question": "A 56-year-old male presents with multiple radiolucent lesions in the mandible. Gel electrophoresis is shown below. What is the most likely diagnosis?",
+        "choices": [
+          "Multiple myeloma",
+          "Thalassemia",
+          "Eosinophilic granuloma",
+          "Amyloidosis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 165,
+        "question": "A 15-year-old boy presents with joint swelling following trauma and reports having had similar recurrent episodes since childhood. What is the most likely underlying cause?",
+        "choices": [
+          "Immune thrombocytopenic purpura (ITP)",
+          "Disseminated intravascular coagulation (DIC)",
+          "Hemophilia A",
+          "Glanzmann thrombasthenia"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 166,
+        "question": "An elderly male chronic smoker presents with hypercalcemia as part of a paraneoplastic syndrome. What is the most likely cause of the elevated calcium level in this scenario?",
+        "choices": [
+          "Insulin-like substance",
+          "Calcitonin",
+          "Parathyroid hormone-related peptide (PTHrP)",
+          "Ectopic Vitamin D production"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 167,
+        "question": "A patient presents with a chronic cough that is productive, especially in the mornings. The cough worsens with changes in posture. On auscultation, crepitations are heard, and digital clubbing is noted. What is the most probable diagnosis?",
+        "choices": [
+          "Asthma",
+          "Chronic bronchitis",
+          "Bronchiectasis",
+          "Emphysema"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 168,
+        "question": "A patient presents with a stab injury to the chest and distended neck veins. What is the most immediate and appropriate intervention?",
+        "choices": [
+          "IV fluids",
+          "Pericardiocentesis",
+          "Incision and drainage",
+          "External jugular vein cannulation"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 169,
+        "question": "A patient suddenly collapses and loses consciousness, but later regains consciousness on his own. On evaluation, he is diagnosed with complete heart block. Which of the following conditions is most likely associated with this episode?",
+        "choices": [
+          "Wolff-Parkinson-White syndrome",
+          "Stokes-Adams syndrome",
+          "Myocardial infarction",
+          "Sick sinus syndrome"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 170,
+        "question": "To effectively prevent rheumatic fever, within how many days from the onset of a sore throat should antibiotic prophylaxis be initiated?",
+        "choices": [
+          "5 days",
+          "7 days",
+          "9 days",
+          "11 days"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 171,
+        "question": "A patient presents with a stab injury to the chest. On examination, he has hypotension, distended neck veins, muffled heart sounds, and pulsus paradoxus. What should be the immediate next step in management?",
+        "choices": [
+          "Pericardiocentesis",
+          "Needle decompression",
+          "Chest tube insertion",
+          "Intravenous fluids"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 172,
+        "question": "If the combined width of the mandibular incisors is known, which method allows prediction of the space required for the unerupted canines and premolars?",
+        "choices": [
+          "Pont’s analysis",
+          "Bolton’s analysis",
+          "Tanaka-Johnston analysis",
+          "Carey’s analysis"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 173,
+        "question": "Which of the following parameters measures the percentage of incisor visibility relative to the clinical crown height?",
+        "choices": [
+          "Smile Index",
+          "Smile Arc",
+          "Bolton’s Ratio",
+          "Morley’s Ratio"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 174,
+        "question": "In Harvold cephalometric analysis, which of the following linear measurements is used to assess the length of the mandible?",
+        "choices": [
+          "Condylion–Pogonion",
+          "Gonion–Gnathion",
+          "Pogonion–Gonion",
+          "Gonion–Menton"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 175,
+        "question": "Based on the given diagram, identify the stage of Cervical Vertebral Maturation Index (CVM or CVI) that is illustrated.",
+        "choices": [
+          "C6",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 176,
+        "question": "What is the ideal distance between the X-ray source and the mid-sagittal plane (MSP) in radiographic imaging?",
+        "choices": [
+          "5 feet",
+          "6 feet",
+          "7 feet",
+          "8 feet"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 177,
+        "question": "An 8-year-old patient has a combined mesiodistal width of 19.5 mm for the four mandibular incisors. Using the Tanaka- Johnston analysis, what is the predicted width of the unerupted mandibular canine and premolars on one side?",
+        "choices": [
+          "20.5 mm",
+          "20.25 mm",
+          "20.75 mm",
+          "20 mm"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 178,
+        "question": "According to the Ackerman-Proffit classification, what is the first criterion evaluated in the assessment of malocclusion?",
+        "choices": [
+          "Class",
+          "Type",
+          "Profile",
+          "Alignment"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 179,
+        "question": "In the Proffit and Ackerman classification of malocclusion, circles labeled 3, 4, and 5 correspond to which planes of space?",
+        "choices": [
+          "Transverse, sagittal, vertical",
+          "Sagittal, transverse, vertical",
+          "Vertical, sagittal, transverse",
+          "Vertical, transverse, sagittal"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 180,
+        "question": "Which of the following orthodontic appliances generates a one-couple system of force?",
+        "choices": [
+          "Cantilever spring",
+          "Utility arch wire",
+          "Headgear",
+          "Transpalatal arch"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 181,
+        "question": "Which of the following appliances is most appropriate for palatal expansion after growth completion?",
+        "choices": [
+          "NiTi palatal expander",
+          "Removable appliance with jackscrew",
+          "Mini-implant assisted palatal expander",
+          "Quad helix"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 182,
+        "question": "Which of the following represents the most recently introduced beta titanium alloy utilized in orthodontic treatment?",
+        "choices": [
+          "TMA",
+          "CNA",
+          "Double Flex",
+          "Beta III Titanium"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 183,
+        "question": "A 60 year-old controlled diabetic patient visits your office for implant supported prostheses. What should be the most important governing factor determining the success of the treatment?",
+        "choices": [
+          "Duration of diabetes",
+          "Medication history",
+          "Dietary habits",
+          "Density of bone"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 184,
+        "question": "Which of the following has the lowest modulus of elasticity?",
+        "choices": [
+          "Co Cr",
+          "M NiTi",
+          "SS",
+          "Beta titanium"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 185,
+        "question": "A patient on low-dose aspirin is scheduled for a dental extraction. What should be done regarding aspirin therapy?",
+        "choices": [
+          "Continue aspirin",
+          "Stop aspirin immediately",
+          "Double the dose before extraction",
+          "Stop aspirin 7 days prior"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 186,
+        "question": "A patient receiving penicillin prophylaxis in the dental clinic develops sudden breathlessness and hypotension (BP 70/40 mmHg) within 5 minutes. Which drug should be administered immediately as a life-saving measure?",
+        "choices": [
+          "Epinephrine",
+          "Norepinephrine",
+          "Felypressin",
+          "Atropine"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 187,
+        "question": "A child presents with a toothache. Which of the following is the antibiotic of choice for pediatric dental infections?",
+        "choices": [
+          "Tetracycline",
+          "Vancomycin",
+          "Amoxicillin",
+          "Clindamycin"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 188,
+        "question": "In which of the following conditions is antibiotic prophylaxis recommended before dental procedures to reduce the risk of infective endocarditis?",
+        "choices": [
+          "Presence of a prosthetic heart valve",
+          "Hypertrophic cardiomyopathy",
+          "History of mitral valve repair (done 5 years ago)",
+          "Isolated mitral valve prolapse"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 189,
+        "question": "Following the placement of gingival retraction cords during a dental procedure, a patient begins to experience bleeding from the gingiva. Which of the following options is most effective in controlling this bleeding?",
+        "choices": [
+          "Normal saline",
+          "Povidone-iodine gargles",
+          "Sodium hypochlorite",
+          "Gelatin foam"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 190,
+        "question": "During forceps extraction, which part of the following is used as a dilating instrument?",
+        "choices": [
+          "Alveolar socket",
+          "Handle of the forceps",
+          "Beak of the forceps",
+          "Tooth"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 191,
+        "question": "A patient taking low-dose aspirin (75 mg) for angina is scheduled for endodontic treatment. What should be done regarding aspirin therapy?",
+        "choices": [
+          "Stop 3–4 days before",
+          "No need to stop",
+          "Stop 1 hour before",
+          "Stop 1 day before"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 192,
+        "question": "Which of the following best describes the central nervous system (CNS) response to lignocaine toxicity?",
+        "choices": [
+          "CNS depression only",
+          "Progressive CNS depression followed by excitation",
+          "Initial CNS excitation followed by subsequent depression",
+          "Continuous CNS only"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 193,
+        "question": "Why is it difficult to achieve effective local anesthesia in a patient with inflamed dental pulp?",
+        "choices": [
+          "Elevated pH in inflamed tissue",
+          "Enhanced diffusion of local anesthetic into the axolemma",
+          "Increased blood flow in the inflamed tissue",
+          "Increased ionic form of local anesthetic in inflamed area"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 194,
+        "question": "In which of the following clinical situations is the Vazirani-Akinosi technique most appropriately indicated?",
+        "choices": [
+          "Extraction of multiple teeth across quadrants",
+          "Limited mouth opening / Mouth opening is less than 4 cm",
+          "Inadequate anesthesia with conventional inferior alveolar nerve block",
+          "For maxillary molar extraction"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 195,
+        "question": "Which of the following is a possible complication of using Champy's superior border miniplate fixation technique for mandibular angle fractures?",
+        "choices": [
+          "Injury to the lingual nerve",
+          "Resistance to torsional forces in complex fractures",
+          "Provides functionally stable fixation",
+          "Acts as a compression band"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 196,
+        "question": "A patient presents with painful restriction of mouth opening, without any history of joint sounds. MRI shows the articular disc in a normal position in closed-mouth view with no translational movement on attempted mouth opening. What is the most appropriate initial treatment approach?",
+        "choices": [
+          "Arthrocentesis",
+          "Arthroscopic surgery",
+          "Discoplasty",
+          "Conservative management with soft diet, limited movement, and analgesics"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 197,
+        "question": "A patient with a radiographically confirmed chronic oroantral fistula presents with nasal pus discharge. What would be the most appropriate treatment option?",
+        "choices": [
+          "Administer antibiotics, excise the epithelial lining, and close the defect using a local flap",
+          "Use an acrylic plate with antibiotics and monitor for spontaneous healing",
+          "Apply titanium mesh with a buccal flap and buccal fat pad for closure",
+          "Perform pus culture, sinus lavage, start empirical antibiotics, and allow spontaneous closure"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 198,
+        "question": "A 10-year-old girl presents with a painless, bluish swelling on the floor of the mouth. On clinical examination, the lesion is identified as a mucous extravasation cyst associated with the sublingual gland. What is the most appropriate treatment for this condition?",
+        "choices": [
+          "Surgical removal of the sublingual gland",
+          "Simple incision and drainage",
+          "Empirical antibiotic therapy",
+          "Marsupialization of the cyst"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 199,
+        "question": "A patient presents with severe submandibular swelling, trismus, and a raised floor of the mouth. CT imaging shows severe cellulitis with pus formation. What should be the immediate next step in management?",
+        "choices": [
+          "Pus culture",
+          "Intravenous Clindamycin",
+          "Incision and drainage",
+          "Tracheostomy"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 200,
+        "question": "Trismus is most commonly due to spasm or involvement of which muscle?",
+        "choices": [
+          "Lateral pterygoid",
+          "Medial pterygoid",
+          "Masseter",
+          "Temporalis"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 201,
+        "question": "Which of the following statements about the use of CPAP (Continuous Positive Airway Pressure) in Obstructive Sleep Apnea (OSA) is correct?",
+        "choices": [
+          "CPAP increases throat air pressure during sleep",
+          "CPAP prevents airway collapse only when used with an oral appliance",
+          "CPAP is primarily used for OSA cases requiring invasive treatment",
+          "CPAP is not effective in severe cases of OSA"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 202,
+        "question": "A 22-year-old male presents with a facial laceration after being struck with a broken glass bottle. He is hemodynamically stable, but exhibits inability to close his left eye and cannot smile on the left side.Which anatomical structure is most likely injured?",
+        "choices": [
+          "Submandibular gland",
+          "Parotid gland",
+          "Masseter",
+          "Temporalis"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 203,
+        "question": "The superior bulb of the internal jugular vein is anatomically related to which wall of the tympanic cavity?",
+        "choices": [
+          "Roof",
+          "Floor",
+          "Medial wall",
+          "Lateral wall"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 204,
+        "question": "A 55-year-old female with a history of chronic tobacco chewing and alcohol use presents with a lesion on the lower lip. Biopsy confirms squamous cell carcinoma. Which of the following lymph nodes is most likely to be the first site of lymphatic drainage from this malignancy?",
+        "choices": [
+          "Occipital",
+          "Parotid",
+          "Submental",
+          "Retropharyngeal"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 205,
+        "question": "A patient sustains a superficial slash injury to the neck, which results in the development of an air embolism. Which of the following structures is most likely injured?",
+        "choices": [
+          "External Jugular Vein",
+          "Common Carotid Artery",
+          "Subclavian Artery",
+          "Jugular Venous Plexus"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 206,
+        "question": "A patient experienced a brief loss of consciousness, and CT imaging revealed a brain tumor. After regaining consciousness, the patient presents with unilateral downward and lateral deviation of the eye, ptosis (drooping eyelid), and pupil dilation. Which of the following cranial nerves is most likely affected by the tumor?",
+        "choices": [
+          "Optic nerve",
+          "Oculomotor nerve",
+          "Facial nerve",
+          "Trochlear nerve"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 207,
+        "question": "Following an elective partial thyroidectomy, a patient complains of difficulty swallowing and aspiration into the airway. Examination reveals loss of sensory innervation above the vocal folds. Which nerve was most likely injured during surgery?",
+        "choices": [
+          "External branch of the superior laryngeal nerve (SLN)",
+          "Internal branch of the superior laryngeal nerve (SLN)",
+          "Recurrent laryngeal nerve",
+          "Lingual nerve"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 208,
+        "question": "Which of the following is not supplied by the Facial Nerve?",
+        "choices": [
+          "Posterior Auricular",
+          "Nerve to Stapedius",
+          "Deep Petrosal",
+          "Chorda Tympani"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 209,
+        "question": "Which vessel passes between the roots of the auriculotemporal nerve?",
+        "choices": [
+          "Lingual nerve",
+          "Inferior alveolar artery",
+          "Maxillary vein",
+          "Middle meningeal artery"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 210,
+        "question": "Following a road traffic accident, a patient suffered trauma from a dashboard impact. Clinical and radiographic investigations revealed damage to the inferior alveolar nerve at its origin. Which of the following muscles is most likely to be paralyzed?",
+        "choices": [
+          "Geniohyoid",
+          "Mylohyoid",
+          "Stylohyoid",
+          "Hyoglossus"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 211,
+        "question": "A full-term newborn presents with a unilateral cleft lip. This condition results from the failure of fusion between which of the following embryological structures?",
+        "choices": [
+          "Lateral nasal process and maxillary process",
+          "Median nasal process and maxillary process",
+          "Frontonasal process and maxillary process",
+          "Median nasal process and premaxillary segment"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 212,
+        "question": "A child is undergoing surgery for a neural tube defect. Examination reveals that the dura mater and arachnoid around the spinal cord are intact, but there is a defect in the vertebral arches only. Which of the following is the most likely diagnosis?",
+        "choices": [
+          "Meningocele",
+          "Meningomyelocele",
+          "Spina bifida occulta",
+          "Rachischisis"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 213,
+        "question": "The buccopharyngeal membrane is formed by the junction of which two embryonic layers?",
+        "choices": [
+          "Foregut ectoderm and oral endoderm",
+          "Oral ectoderm and foregut endoderm",
+          "Neural ectoderm and foregut endoderm",
+          "Oral ectoderm and hindgut endoderm"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 214,
+        "question": "Which of the following nerves is the pretrematic branch associated with the first pharyngeal (mandibular) arch?",
+        "choices": [
+          "Facial nerve",
+          "Recurrent laryngeal",
+          "External laryngeal",
+          "Chorda tympani"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 215,
+        "question": "Wallerian degeneration is seen in:",
+        "choices": [
+          "Muscle",
+          "Nerve",
+          "Bone",
+          "Tendon"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 216,
+        "question": "Which of the following does not have antibacterial action in saliva?",
+        "choices": [
+          "Lysozyme",
+          "Lactoferrin",
+          "Lactoperoxidase",
+          "Lipase"
+        ],
+        "answer": 4
+      },
+      {
+        "num": 217,
+        "question": "A 50-year-old patient reported with swelling in the oral cavity. Radiographic examination showed a sunburst appearance. What is the most likely diagnosis?",
+        "choices": [
+          "Fibrosarcoma",
+          "Osteosarcoma",
+          "Osteoblastoma",
+          "Chondrosarcoma"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 218,
+        "question": "A female child patient presented with brownish discoloration of teeth. On examination, the enamel appeared normal but chipped off easily. Radiographic examination revealed obliteration of pulp chambers and root canals. The patient also reported that her brothers have similar dental findings. What is the most likely diagnosis?",
+        "choices": [
+          "Amelogenesis imperfecta",
+          "Dentinogenesis imperfecta",
+          "Enamel hypoplasia",
+          "Odontodysplasia"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 219,
+        "question": "A young girl presented with swelling in the anterior region of the mandible with buccal cortex expansion. CT scan shows multiciocular radiolucency. On aspiration, only a few drops of blood were obtained. What is the most likely provisional diagnosis?",
+        "choices": [
+          "Central Giant Cell Granuloma (CGCG)",
+          "Ameloblastoma",
+          "Central bone cyst",
+          "Radicular cyst"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 220,
+        "question": "A 13-year-old male patient presented with swelling in the mandibular area. Radiographic examination showed parallel rows of new bone formation over the buccal cortex. What is the most likely diagnosis?",
+        "choices": [
+          "Garre's osteomyelitis",
+          "Acute suppurative osteomyelitis",
+          "Chronic suppurative osteomyelitis",
+          "Diffuse sclerosing osteomyelitis"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 221,
+        "question": "Deficiency of amelogenin results in:",
+        "choices": [
+          "Hypoplastic enamel matrix",
+          "Enamel matrix with no rods",
+          "Hypomatured enamel matrix",
+          "Hypocalcified enamel matrix"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 222,
+        "question": "Interstitial glossitis is a feature of:",
+        "choices": [
+          "Primary syphilis",
+          "Secondary syphilis",
+          "Tertiary syphilis",
+          "Congenital syphilis"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 223,
+        "question": "The given histopathological section shows large cells. The immunohistochemistry is positive for which infection?",
+        "choices": [
+          "Cytomegalovirus (CMV)",
+          "Herpes simplex virus (HSV)",
+          "Epstein-Barr virus (EBV)",
+          "Varicella-zoster virus (VZV)"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 224,
+        "question": "A patient with type 2 diabetes mellitus presents with gingivitis. What is the most common subgingival flora associated with this condition?",
+        "choices": [
+          "Actinobacteria and Fusobacterium nucleatum",
+          "Prevotella intermedia and Tannerella forsythia",
+          "Porphyromonas gingivalis and Treponema denticola",
+          "Tannerella forsythia and Streptococcus"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 225,
+        "question": "Reverse architecture of bone is commonly found in:",
+        "choices": [
+          "Traumatic occlusion (TFO)",
+          "Necrotizing ulcerative periodontitis",
+          "Chronic periodontitis",
+          "Food impaction"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 226,
+        "question": "What is the ideal follow-up or periodontal maintenance recall interval for a patient with multiple missing teeth using a removable prosthesis?",
+        "choices": [
+          "2 months",
+          "Every month",
+          "6-12 months",
+          "Twice a month"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 227,
+        "question": "Which of the following is an example of a stochastic effect of radiation?",
+        "choices": [
+          "Radiation-induced skin cancer",
+          "Skin burns",
+          "Osteoradionecrosis",
+          "Cataract"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 228,
+        "question": "Diplopia is most commonly associated with:",
+        "choices": [
+          "Nasal fracture",
+          "Craniofacial dysfunction",
+          "Zygomatico-maxillary complex fracture",
+          "Mandibular fracture"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 229,
+        "question": "A patient presents with nasal congestion, discharge, and nasal bleeding for the past 2 months. There is also a history of spontaneous exfoliation of the upper molar tooth. What is the most probable clinical diagnosis?",
+        "choices": [
+          "Maxillary sinus adenoma",
+          "Maxillary sinus malignancy",
+          "Chronic maxillary sinusitis",
+          "Tubercular sinusitis"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 230,
+        "question": "Flux is primarily used to:",
+        "choices": [
+          "Remove oxides",
+          "Increase the strength",
+          "Accelerate the burning process",
+          "Polish the restoration"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 231,
+        "question": "A 14-year-old patient undergoing orthodontic assessment presents with a skeletal Class II malocclusion and a high mandibular plane angle. Which of the following is a contraindication for functional appliance therapy in this case?",
+        "choices": [
+          "Actively growing patient",
+          "Skeletal Class II pattern",
+          "High mandibular plane angle",
+          "Retruded mandible"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 232,
+        "question": "Choking off effect of enamel is seen:",
+        "choices": [
+          "After hand over mouth exercise",
+          "After sodium fluoride application",
+          "After a traumatic dental injury",
+          "In a young permanent tooth with a deep dentinal carious lesion"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 233,
+        "question": "Which of the following is not a prerequisite for the use of an anterior inclined plane appliance?",
+        "choices": [
+          "Enough space in the maxillary arch",
+          "Normal to severe anterior crossbite",
+          "Eruption of permanent mandibular canines",
+          "Proper mandibular teeth to support acrylic buildup"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 234,
+        "question": "Difference between periodontal and pulpal abscess can best be elicited by:",
+        "choices": [
+          "Radiograph",
+          "Pulp vitality test",
+          "Thermal test",
+          "Sensitivity to percussion"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 235,
+        "question": "Over expressive parents with neglect of the child are classified as:",
+        "choices": [
+          "Overprotective",
+          "Overindulgent",
+          "Neglectful",
+          "Hostile"
+        ],
+        "answer": 2
+      },
+      {
+        "num": 236,
+        "question": "Color of number 8 size file is:",
+        "choices": [
+          "Pink",
+          "Purple",
+          "Grey",
+          "Violet"
+        ],
+        "answer": 3
+      },
+      {
+        "num": 237,
+        "question": "Why do we bevel the cavosurface margins of composite cavity preparations?",
+        "choices": [
+          "To enhance micromechanical bonding",
+          "To remove unsupported enamel rods",
+          "To improve convenience form",
+          "To place margins in self-cleanable areas"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 238,
+        "question": "Which of these surgical orthodontic procedures is least stable?",
+        "choices": [
+          "Maxillary widening",
+          "Mandibular advancement",
+          "Maxillary superior positioning",
+          "Mandibular setback"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 239,
+        "question": "Caries reduction percentage is highest when fluoride is delivered through:",
+        "choices": [
+          "Public water supply",
+          "Fluoridated dentifrices",
+          "Sodium fluoride varnish (5%)",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "num": 240,
+        "question": "Which pontic design is most commonly used for anterior teeth?",
+        "choices": [
+          "Ridge lap",
+          "Sanitary",
+          "Ovate",
+          "Modified ridge lap"
+        ],
+        "answer": 4
       }
     ]
   }
